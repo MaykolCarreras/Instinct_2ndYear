@@ -184,7 +184,7 @@ class lexer:
 
 
 
-with open ("./creatures/uruc.ins",'r') as archive:
+with open ("./creatures/uruk.ins",'r') as archive:
     text=archive.read()
 
 L=lexer(text)
